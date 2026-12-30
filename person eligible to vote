@@ -1,0 +1,5 @@
+n=int(input("enter the age:"))
+if n>=18:
+    print("person eligible to vote")
+else:
+    print(f"person not eligible to vote he needs {18-n} more years to vote")
