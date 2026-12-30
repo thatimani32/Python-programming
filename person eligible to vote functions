@@ -1,0 +1,7 @@
+def my_function(n):
+    if n>=18:
+        return "person eligible to vote"
+    else:
+        return f"person not eligible to vote he needs {18-n} more years to vote"
+n=int(input("enter the age:"))
+print(my_function(n))
